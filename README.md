@@ -21,7 +21,7 @@ Monitor ringan untuk **VPS NAT**: cek uptime situs/port, pantau CPU/RAM/disk, ki
 ## Instalasi
 
 ```bash
-git clone https://github.com/hf7509317-commits!
+git clone https://github.com/hf7509317-commits
 /natwatch.git
 cd natwatch
 sudo ./install.sh
