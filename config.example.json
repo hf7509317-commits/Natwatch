@@ -1,0 +1,14 @@
+{
+  "interval": 60,
+  "retries": 2,
+  "telegram": {
+    "token": "ISI_TOKEN_BOT_DARI_BOTFATHER",
+    "chat_id": "ISI_CHAT_ID_KAMU"
+  },
+  "thresholds": { "cpu": 90, "mem": 90, "disk": 90 },
+  "web": { "enabled": false, "bind": "127.0.0.1", "port": 8080 },
+  "checks": [
+    { "name": "Google", "type": "http", "target": "https://www.google.com" },
+    { "name": "SSH VPS lain", "type": "tcp", "target": "1.2.3.4:22" }
+  ]
+}
